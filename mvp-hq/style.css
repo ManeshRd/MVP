@@ -72,3 +72,5 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .crm-stage[data-stage="Not interested"]{color:#ff929e;background:#3b1e25;border-color:#69333d}
 
 .crm-stage[data-stage="Potential"]{color:#ffe45c;background:#343016;border-color:#625722}
+
+.crm-stage[data-stage="Interested"]{color:#ff9bd5;background:#382039;border-color:#66365e}
