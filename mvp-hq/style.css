@@ -70,3 +70,5 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .crm-stage[data-stage="Closed"]{color:#39ff14;background:#142b19;border-color:#2b5b28}
 .crm-stage[data-stage="Ghosted"]{color:#c1c7ce;background:#292d33;border-color:#454c55}
 .crm-stage[data-stage="Not interested"]{color:#ff929e;background:#3b1e25;border-color:#69333d}
+
+.crm-stage[data-stage="Potential"]{color:#ffe45c;background:#343016;border-color:#625722}
